@@ -1,0 +1,12 @@
+{
+  "product": "NearMesh",
+  "platform": "desktop",
+  "channel": "production",
+  "version": "1.0.0",
+  "fileName": "NearMesh-Setup-1.0.0.exe",
+  "currentBuild": 41,
+  "sizeMB": 81.5,
+  "sha256": "39e1ebf9996f99ce94fc2223a59344fb8ec534370969eda88ba0dc3600bd85bc",
+  "downloadUrl": "https://github.com/muhammad-awais-web-dev/nearmesh/releases/download/desktop-build-41-1/NearMesh-Setup-0.3.0-build.41.exe",
+  "note": "Build 41 is the v1 production build, unsigned until a code-signing certificate is added. Next production installer is NearMesh-Setup-1.0.0.exe on dot-software releases."
+}

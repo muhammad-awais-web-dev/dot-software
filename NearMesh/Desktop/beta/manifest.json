@@ -1,0 +1,7 @@
+{
+  "product": "NearMesh",
+  "platform": "desktop",
+  "channel": "beta",
+  "version": "1.0.0",
+  "note": "Beta/debug builds land here, labelled beta, never picked by default. Android beta assets: NearMesh-v1.0.0-beta.<build>.apk. Desktop beta: NearMesh-Setup-1.0.0-build.<build>.exe plus latest.yml and blockmap."
+}

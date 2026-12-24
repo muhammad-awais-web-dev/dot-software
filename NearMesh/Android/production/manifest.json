@@ -1,0 +1,12 @@
+{
+  "product": "NearMesh",
+  "platform": "android",
+  "channel": "production",
+  "version": "1.0.0",
+  "fileName": "NearMesh-v1.0.0.apk",
+  "currentBuild": 101,
+  "sizeMB": 14.2,
+  "sha256": "323db95a2e1f9d3b2bda5baa669e9c1798dd8e3b10fa50533f61543d9f90d40d",
+  "downloadUrl": "https://github.com/muhammad-awais-web-dev/nearmesh/releases/download/android-build-101-1/app-debug.apk",
+  "note": "Build 101 is the v1 production build. Its asset still carries the old app-debug.apk name; from the next build the asset is NearMesh-v1.0.0.apk and moves to dot-software releases. Play Store builds disable the in-app updater."
+}
